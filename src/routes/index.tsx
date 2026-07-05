@@ -32,7 +32,8 @@ function Index() {
         {/* Header */}
         <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-dashed border-pink-deep/40">
           <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-            <button onClick={() => go("home")} className="flex items-center gap-2">
+            <button onClick={() => go("home")} className="flex items-center gap-2 relative">
+              <img src={frog.url} alt="" aria-hidden className="h-12 md:h-14 hop" />
               <img src={logo.url} alt="Lilypad Nails" className="h-14 md:h-16 wiggle" />
             </button>
             <button
@@ -51,7 +52,10 @@ function Index() {
           <div className="fixed inset-0 z-50 bg-cream/95" style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "500px", backgroundBlendMode: "overlay" }}>
             <div className="min-h-screen bg-cream/80 flex flex-col">
               <div className="flex justify-between items-center p-4 max-w-6xl mx-auto w-full">
-                <img src={logo.url} alt="" className="h-14" />
+                <div className="flex items-center gap-2">
+                  <img src={frog.url} alt="" aria-hidden className="h-14 hop" />
+                  <img src={logo.url} alt="" className="h-14" />
+                </div>
                 <button onClick={() => setOpen(false)} aria-label="Close" className="doodle-border bg-white p-2">
                   <X className="w-6 h-6 text-pink-deep" />
                 </button>
@@ -111,10 +115,13 @@ function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: stri
 function Home({ go }: { go: (s: Section) => void }) {
   return (
     <div className="space-y-16">
-      <section className="text-center">
+      <section className="text-center relative">
+        <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute -top-4 -left-4 w-32 hop" />
+        <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute top-10 -right-4 w-24 float-slow -scale-x-100" />
         <div className="inline-block float-slow">
           <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-64 md:w-96 drop-shadow-md" />
         </div>
+        <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-32 -mt-2 hop" />
         <h2 className="mt-6 font-hand text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
         <p className="mt-4 max-w-xl mx-auto font-body text-lg text-foreground/80">
           Handmade press-on nail sets, supplies, and custom designs — made one lilypad at a time in Pakistan.
