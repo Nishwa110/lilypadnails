@@ -107,3 +107,11 @@
 }
 
 @utility float-slow { animation: float 4s ease-in-out infinite; }
+
+@keyframes hop {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  25% { transform: translateY(-12px) rotate(0deg); }
+  50% { transform: translateY(0) rotate(3deg); }
+  75% { transform: translateY(-6px) rotate(0deg); }
+}
+@utility hop { animation: hop 2.8s ease-in-out infinite; }
