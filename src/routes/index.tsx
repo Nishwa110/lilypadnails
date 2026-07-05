@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Menu, X, Instagram, Mail, MessageCircle, Heart, Sparkles, Flower2 } from "lucide-react";
 import logo from "@/assets/lilypad-logo.png.asset.json";
 import bg from "@/assets/lilypad-bg.png.asset.json";
+import frog from "@/assets/lilypad-frog.png.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Index,
