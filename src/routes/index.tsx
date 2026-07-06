@@ -27,10 +27,13 @@ function Index() {
   const go = (s: Section) => { setSection(s); setOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
   return (
-    <div className="min-h-screen relative overflow-x-hidden" style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "500px" }}>
-      <div className="min-h-screen bg-cream/70 backdrop-blur-[1px]">
+    <div className="min-h-screen relative overflow-x-hidden bg-cream">
+      <div className="min-h-screen">
         {/* Header */}
-        <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-dashed border-pink-deep/40">
+        <header
+          className="sticky top-0 z-40 backdrop-blur border-b-2 border-dashed border-pink-deep/40"
+          style={{ backgroundImage: `url(${bg.url}), linear-gradient(rgba(253,247,240,0.85), rgba(253,247,240,0.85))`, backgroundSize: "400px, auto", backgroundBlendMode: "overlay, normal" }}
+        >
           <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
             <button onClick={() => go("home")} className="flex items-center gap-2 relative">
               <img src={frog.url} alt="" aria-hidden className="h-12 md:h-14 hop" />
@@ -49,8 +52,8 @@ function Index() {
 
         {/* Doodle Menu Overlay */}
         {open && (
-          <div className="fixed inset-0 z-50 bg-cream/95" style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "500px", backgroundBlendMode: "overlay" }}>
-            <div className="min-h-screen bg-cream/80 flex flex-col">
+          <div className="fixed inset-0 z-50 bg-cream">
+            <div className="min-h-screen flex flex-col">
               <div className="flex justify-between items-center p-4 max-w-6xl mx-auto w-full">
                 <div className="flex items-center gap-2">
                   <img src={frog.url} alt="" aria-hidden className="h-14 hop" />
@@ -160,7 +163,7 @@ function Sets() {
           Our handmade nail sets are being painted right now.
         </p>
         <p className="mt-2 font-body text-foreground/70">
-          Follow us on Instagram <a className="text-pink-deep underline" href="https://instagram.com" target="_blank" rel="noreferrer">@lilypadnails.pk</a> to be the first to see the drops!
+          Follow us on Instagram <a className="text-pink-deep underline" href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer">@lilypadnails.pk</a> to be the first to see the drops!
         </p>
       </div>
     </div>
@@ -250,7 +253,7 @@ function Shipping() {
 
 function Contact() {
   const items = [
-    { icon: <Instagram className="w-6 h-6" />, label: "Instagram", value: "@lilypadnails.pk", href: "https://instagram.com/lilypadnails.pk" },
+    { icon: <Instagram className="w-6 h-6" />, label: "Instagram", value: "@lilypadnails.pk", href: "https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" },
     { icon: <MessageCircle className="w-6 h-6" />, label: "WhatsApp", value: "+92 330 1561394", href: "https://wa.me/923301561394" },
     { icon: <Mail className="w-6 h-6" />, label: "Email", value: "lilypadnails.pk@gmail.com", href: "mailto:lilypadnails.pk@gmail.com" },
   ];
