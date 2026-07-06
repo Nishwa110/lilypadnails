@@ -34,44 +34,44 @@ function Index() {
       <div className="min-h-screen">
         {/* Header */}
         <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-dashed border-pink-deep/40">
-          <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-            <button onClick={() => go("home")} className="flex items-center gap-2 relative">
-              <img src={frog.url} alt="" aria-hidden className="h-12 md:h-14 hop" />
-              <img src={logo.url} alt="Lilypad Nails" className="h-20 md:h-24 wiggle" />
+          <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 sm:py-3 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
+            <button onClick={() => go("home")} className="flex min-w-0 items-center gap-1 sm:gap-2 relative">
+              <img src={frog.url} alt="" aria-hidden className="h-8 sm:h-12 md:h-14 shrink-0 hop" />
+              <img src={logo.url} alt="Lilypad Nails" className="h-14 sm:h-20 md:h-24 wiggle" />
             </button>
             <button
               onClick={() => setOpen(true)}
               aria-label="Open menu"
-              className="doodle-border bg-white px-4 py-2 flex items-center gap-2 hover:bg-pink/30 transition-colors"
+              className="doodle-border bg-white px-3 sm:px-4 py-2 flex items-center gap-1 sm:gap-2 shrink-0 hover:bg-pink/30 transition-colors"
             >
               <Menu className="w-5 h-5 text-pink-deep" />
-              <span className="font-hand text-xl text-pink-deep">menu</span>
+              <span className="font-hand text-lg sm:text-xl text-pink-deep">menu</span>
             </button>
           </div>
         </header>
 
         {/* Doodle Menu Overlay */}
         {open && (
-          <div className="fixed inset-0 z-50" style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.9), rgba(253,247,240,0.9)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px" }}>
+          <div className="fixed inset-0 z-50 overflow-y-auto" style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.9), rgba(253,247,240,0.9)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px" }}>
             <div className="min-h-screen flex flex-col">
-              <div className="flex justify-between items-center p-4 max-w-6xl mx-auto w-full">
-                <div className="flex items-center gap-2">
-                  <img src={frog.url} alt="" aria-hidden className="h-14 hop" />
-                  <img src={logo.url} alt="" className="h-20" />
+              <div className="flex justify-between items-center p-3 sm:p-4 max-w-6xl mx-auto w-full gap-3">
+                <div className="flex min-w-0 items-center gap-2">
+                  <img src={frog.url} alt="" aria-hidden className="h-10 sm:h-14 shrink-0 hop" />
+                  <img src={logo.url} alt="" className="h-14 sm:h-20" />
                 </div>
-                <button onClick={() => setOpen(false)} aria-label="Close" className="doodle-border bg-white p-2">
+                <button onClick={() => setOpen(false)} aria-label="Close" className="doodle-border bg-white p-2 shrink-0">
                   <X className="w-6 h-6 text-pink-deep" />
                 </button>
               </div>
-              <nav className="flex-1 flex flex-col items-center justify-center gap-4 p-6">
+              <nav className="flex-1 flex flex-col items-center justify-center gap-3 sm:gap-4 p-4 sm:p-6">
                 {menu.map((m, i) => (
                   <button
                     key={m.id}
                     onClick={() => go(m.id)}
-                    className="doodle-card px-8 py-4 w-full max-w-md text-left hover:scale-105 transition-transform"
+                    className="doodle-card px-5 sm:px-8 py-3 sm:py-4 w-full max-w-md text-left hover:scale-105 transition-transform"
                     style={{ transform: `rotate(${i % 2 ? -1.5 : 1.5}deg)` }}
                   >
-                    <span className="font-display text-3xl md:text-4xl text-pink-deep">
+                    <span className="font-display text-2xl sm:text-3xl md:text-4xl text-pink-deep">
                       {m.doodle} {m.label}
                     </span>
                   </button>
@@ -83,7 +83,7 @@ function Index() {
         )}
 
         {/* Main */}
-        <main className="max-w-6xl mx-auto px-4 py-10 md:py-16">
+        <main className="max-w-6xl mx-auto px-3 sm:px-4 py-8 sm:py-10 md:py-16">
           {section === "home" && <Home go={go} />}
           {section === "sets" && <Sets />}
           {section === "supplies" && <Supplies />}
@@ -104,13 +104,13 @@ function Index() {
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
     <div className="text-center mb-10">
-      <h1 className="font-display text-5xl md:text-7xl text-pink-deep inline-block relative">
+      <h1 className="font-display text-4xl sm:text-5xl md:text-7xl text-pink-deep inline-block relative">
         {children}
         <svg viewBox="0 0 200 12" className="absolute -bottom-2 left-0 w-full h-3" preserveAspectRatio="none">
           <path d="M2,6 Q50,2 100,6 T198,6" fill="none" stroke="var(--sage)" strokeWidth="3" strokeLinecap="round" />
         </svg>
       </h1>
-      {sub && <p className="mt-6 font-hand text-2xl text-foreground/70">{sub}</p>}
+      {sub && <p className="mt-6 font-hand text-xl sm:text-2xl text-foreground/70">{sub}</p>}
     </div>
   );
 }
@@ -122,20 +122,20 @@ function Home({ go }: { go: (s: Section) => void }) {
         <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute -top-4 -left-4 w-32 hop" />
         <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute top-10 -right-4 w-24 float-slow -scale-x-100" />
         <div className="inline-block float-slow">
-          <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-80 md:w-[28rem] drop-shadow-md" />
+          <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-64 sm:w-80 md:w-[28rem] max-w-full drop-shadow-md" />
         </div>
-        <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-32 -mt-2 hop" />
-        <h2 className="mt-6 font-hand text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
-        <p className="mt-4 max-w-xl mx-auto font-body text-lg text-foreground/80">
+        <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-24 sm:w-32 -mt-2 hop" />
+        <h2 className="mt-6 font-hand text-2xl sm:text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
+        <p className="mt-4 max-w-xl mx-auto font-body text-base sm:text-lg text-foreground/80">
           Handmade press-on nail sets, supplies, and custom designs — made one lilypad at a time in Pakistan.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <button onClick={() => go("sets")} className="doodle-border bg-pink-deep text-white px-6 py-3 font-hand text-xl hover:scale-105 transition">💅 Shop Nail Sets</button>
-          <button onClick={() => go("custom")} className="doodle-border bg-white text-pink-deep px-6 py-3 font-hand text-xl hover:scale-105 transition">✨ Custom Order</button>
+          <button onClick={() => go("sets")} className="doodle-border bg-pink-deep text-white px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition">💅 Shop Nail Sets</button>
+          <button onClick={() => go("custom")} className="doodle-border bg-white text-pink-deep px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition">✨ Custom Order</button>
         </div>
       </section>
 
-      <section className="grid md:grid-cols-3 gap-6">
+      <section className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
         {[
           { icon: <Heart className="w-8 h-8" />, title: "Handmade", body: "Every set painted by hand with tiny brushes and big love." },
           { icon: <Sparkles className="w-8 h-8" />, title: "Custom Designs", body: "Dream it up — we'll paint it. Perfect for weddings, birthdays, and everyday cute." },
