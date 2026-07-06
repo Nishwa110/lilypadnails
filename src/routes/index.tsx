@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, Instagram, Mail, MessageCircle, Heart, Sparkles, Flower2 } from "lucide-react";
 import logo from "@/assets/lilypad-logo.png.asset.json";
-import bg from "@/assets/lilypad-bg.png.asset.json";
 import frog from "@/assets/lilypad-frog.png.asset.json";
+import checkeredBg from "@/assets/lilypad-checkered-bg.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -27,17 +27,17 @@ function Index() {
   const go = (s: Section) => { setSection(s); setOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
   return (
-    <div className="min-h-screen relative overflow-x-hidden bg-cream">
+    <div
+      className="min-h-screen relative overflow-x-hidden"
+      style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.82), rgba(253,247,240,0.82)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px", backgroundBlendMode: "normal, normal" }}
+    >
       <div className="min-h-screen">
         {/* Header */}
-        <header
-          className="sticky top-0 z-40 backdrop-blur border-b-2 border-dashed border-pink-deep/40"
-          style={{ backgroundImage: `url(${bg.url}), linear-gradient(rgba(253,247,240,0.85), rgba(253,247,240,0.85))`, backgroundSize: "400px, auto", backgroundBlendMode: "overlay, normal" }}
-        >
+        <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-dashed border-pink-deep/40">
           <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
             <button onClick={() => go("home")} className="flex items-center gap-2 relative">
               <img src={frog.url} alt="" aria-hidden className="h-12 md:h-14 hop" />
-              <img src={logo.url} alt="Lilypad Nails" className="h-14 md:h-16 wiggle" />
+              <img src={logo.url} alt="Lilypad Nails" className="h-20 md:h-24 wiggle" />
             </button>
             <button
               onClick={() => setOpen(true)}
@@ -52,12 +52,12 @@ function Index() {
 
         {/* Doodle Menu Overlay */}
         {open && (
-          <div className="fixed inset-0 z-50 bg-cream">
+          <div className="fixed inset-0 z-50" style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.9), rgba(253,247,240,0.9)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px" }}>
             <div className="min-h-screen flex flex-col">
               <div className="flex justify-between items-center p-4 max-w-6xl mx-auto w-full">
                 <div className="flex items-center gap-2">
                   <img src={frog.url} alt="" aria-hidden className="h-14 hop" />
-                  <img src={logo.url} alt="" className="h-14" />
+                  <img src={logo.url} alt="" className="h-20" />
                 </div>
                 <button onClick={() => setOpen(false)} aria-label="Close" className="doodle-border bg-white p-2">
                   <X className="w-6 h-6 text-pink-deep" />
@@ -122,7 +122,7 @@ function Home({ go }: { go: (s: Section) => void }) {
         <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute -top-4 -left-4 w-32 hop" />
         <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute top-10 -right-4 w-24 float-slow -scale-x-100" />
         <div className="inline-block float-slow">
-          <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-64 md:w-96 drop-shadow-md" />
+          <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-80 md:w-[28rem] drop-shadow-md" />
         </div>
         <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-32 -mt-2 hop" />
         <h2 className="mt-6 font-hand text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
