@@ -83,7 +83,7 @@ function Index() {
         )}
 
         {/* Main */}
-        <main className="max-w-6xl mx-auto px-4 py-10 md:py-16">
+        <main className="max-w-6xl mx-auto px-3 sm:px-4 py-8 sm:py-10 md:py-16">
           {section === "home" && <Home go={go} />}
           {section === "sets" && <Sets />}
           {section === "supplies" && <Supplies />}
