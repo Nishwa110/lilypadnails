@@ -253,7 +253,7 @@ function Shipping() {
 
 function Contact() {
   const items = [
-    { icon: <Instagram className="w-6 h-6" />, label: "Instagram", value: "@lilypadnails.pk", href: "https://instagram.com/lilypadnails.pk" },
+    { icon: <Instagram className="w-6 h-6" />, label: "Instagram", value: "@lilypadnails.pk", href: "https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" },
     { icon: <MessageCircle className="w-6 h-6" />, label: "WhatsApp", value: "+92 330 1561394", href: "https://wa.me/923301561394" },
     { icon: <Mail className="w-6 h-6" />, label: "Email", value: "lilypadnails.pk@gmail.com", href: "mailto:lilypadnails.pk@gmail.com" },
   ];
