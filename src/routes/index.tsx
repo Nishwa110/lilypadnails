@@ -163,7 +163,7 @@ function Sets() {
           Our handmade nail sets are being painted right now.
         </p>
         <p className="mt-2 font-body text-foreground/70">
-          Follow us on Instagram <a className="text-pink-deep underline" href="https://instagram.com" target="_blank" rel="noreferrer">@lilypadnails.pk</a> to be the first to see the drops!
+          Follow us on Instagram <a className="text-pink-deep underline" href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer">@lilypadnails.pk</a> to be the first to see the drops!
         </p>
       </div>
     </div>
