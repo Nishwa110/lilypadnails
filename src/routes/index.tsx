@@ -124,8 +124,8 @@ function Home({ go }: { go: (s: Section) => void }) {
         <div className="inline-block float-slow">
           <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-64 sm:w-80 md:w-[28rem] max-w-full drop-shadow-md" />
         </div>
-        <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-32 -mt-2 hop" />
-        <h2 className="mt-6 font-hand text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
+        <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-24 sm:w-32 -mt-2 hop" />
+        <h2 className="mt-6 font-hand text-2xl sm:text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
         <p className="mt-4 max-w-xl mx-auto font-body text-lg text-foreground/80">
           Handmade press-on nail sets, supplies, and custom designs — made one lilypad at a time in Pakistan.
         </p>
