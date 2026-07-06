@@ -34,18 +34,18 @@ function Index() {
       <div className="min-h-screen">
         {/* Header */}
         <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-dashed border-pink-deep/40">
-          <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-            <button onClick={() => go("home")} className="flex items-center gap-2 relative">
-              <img src={frog.url} alt="" aria-hidden className="h-12 md:h-14 hop" />
-              <img src={logo.url} alt="Lilypad Nails" className="h-20 md:h-24 wiggle" />
+          <div className="max-w-6xl mx-auto px-3 sm:px-4 py-2 sm:py-3 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
+            <button onClick={() => go("home")} className="flex min-w-0 items-center gap-1 sm:gap-2 relative">
+              <img src={frog.url} alt="" aria-hidden className="h-8 sm:h-12 md:h-14 shrink-0 hop" />
+              <img src={logo.url} alt="Lilypad Nails" className="h-14 sm:h-20 md:h-24 wiggle" />
             </button>
             <button
               onClick={() => setOpen(true)}
               aria-label="Open menu"
-              className="doodle-border bg-white px-4 py-2 flex items-center gap-2 hover:bg-pink/30 transition-colors"
+              className="doodle-border bg-white px-3 sm:px-4 py-2 flex items-center gap-1 sm:gap-2 shrink-0 hover:bg-pink/30 transition-colors"
             >
               <Menu className="w-5 h-5 text-pink-deep" />
-              <span className="font-hand text-xl text-pink-deep">menu</span>
+              <span className="font-hand text-lg sm:text-xl text-pink-deep">menu</span>
             </button>
           </div>
         </header>
