@@ -126,12 +126,12 @@ function Home({ go }: { go: (s: Section) => void }) {
         </div>
         <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-24 sm:w-32 -mt-2 hop" />
         <h2 className="mt-6 font-hand text-2xl sm:text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
-        <p className="mt-4 max-w-xl mx-auto font-body text-lg text-foreground/80">
+        <p className="mt-4 max-w-xl mx-auto font-body text-base sm:text-lg text-foreground/80">
           Handmade press-on nail sets, supplies, and custom designs — made one lilypad at a time in Pakistan.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <button onClick={() => go("sets")} className="doodle-border bg-pink-deep text-white px-6 py-3 font-hand text-xl hover:scale-105 transition">💅 Shop Nail Sets</button>
-          <button onClick={() => go("custom")} className="doodle-border bg-white text-pink-deep px-6 py-3 font-hand text-xl hover:scale-105 transition">✨ Custom Order</button>
+          <button onClick={() => go("sets")} className="doodle-border bg-pink-deep text-white px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition">💅 Shop Nail Sets</button>
+          <button onClick={() => go("custom")} className="doodle-border bg-white text-pink-deep px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition">✨ Custom Order</button>
         </div>
       </section>
 
