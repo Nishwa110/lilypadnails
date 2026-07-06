@@ -110,7 +110,7 @@ function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: stri
           <path d="M2,6 Q50,2 100,6 T198,6" fill="none" stroke="var(--sage)" strokeWidth="3" strokeLinecap="round" />
         </svg>
       </h1>
-      {sub && <p className="mt-6 font-hand text-2xl text-foreground/70">{sub}</p>}
+      {sub && <p className="mt-6 font-hand text-xl sm:text-2xl text-foreground/70">{sub}</p>}
     </div>
   );
 }
