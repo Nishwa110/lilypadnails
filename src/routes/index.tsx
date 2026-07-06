@@ -52,12 +52,12 @@ function Index() {
 
         {/* Doodle Menu Overlay */}
         {open && (
-          <div className="fixed inset-0 z-50 bg-cream">
+          <div className="fixed inset-0 z-50" style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.9), rgba(253,247,240,0.9)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px" }}>
             <div className="min-h-screen flex flex-col">
               <div className="flex justify-between items-center p-4 max-w-6xl mx-auto w-full">
                 <div className="flex items-center gap-2">
                   <img src={frog.url} alt="" aria-hidden className="h-14 hop" />
-                  <img src={logo.url} alt="" className="h-14" />
+                  <img src={logo.url} alt="" className="h-20" />
                 </div>
                 <button onClick={() => setOpen(false)} aria-label="Close" className="doodle-border bg-white p-2">
                   <X className="w-6 h-6 text-pink-deep" />
