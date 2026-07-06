@@ -104,7 +104,7 @@ function Index() {
 function SectionTitle({ children, sub }: { children: React.ReactNode; sub?: string }) {
   return (
     <div className="text-center mb-10">
-      <h1 className="font-display text-5xl md:text-7xl text-pink-deep inline-block relative">
+      <h1 className="font-display text-4xl sm:text-5xl md:text-7xl text-pink-deep inline-block relative">
         {children}
         <svg viewBox="0 0 200 12" className="absolute -bottom-2 left-0 w-full h-3" preserveAspectRatio="none">
           <path d="M2,6 Q50,2 100,6 T198,6" fill="none" stroke="var(--sage)" strokeWidth="3" strokeLinecap="round" />
