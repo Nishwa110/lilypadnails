@@ -27,10 +27,13 @@ function Index() {
   const go = (s: Section) => { setSection(s); setOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
   return (
-    <div className="min-h-screen relative overflow-x-hidden" style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "500px" }}>
-      <div className="min-h-screen bg-cream/70 backdrop-blur-[1px]">
+    <div className="min-h-screen relative overflow-x-hidden bg-cream">
+      <div className="min-h-screen">
         {/* Header */}
-        <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b-2 border-dashed border-pink-deep/40">
+        <header
+          className="sticky top-0 z-40 backdrop-blur border-b-2 border-dashed border-pink-deep/40"
+          style={{ backgroundImage: `url(${bg.url}), linear-gradient(rgba(253,247,240,0.85), rgba(253,247,240,0.85))`, backgroundSize: "400px, auto", backgroundBlendMode: "overlay, normal" }}
+        >
           <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
             <button onClick={() => go("home")} className="flex items-center gap-2 relative">
               <img src={frog.url} alt="" aria-hidden className="h-12 md:h-14 hop" />
