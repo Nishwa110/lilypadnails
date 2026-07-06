@@ -52,8 +52,8 @@ function Index() {
 
         {/* Doodle Menu Overlay */}
         {open && (
-          <div className="fixed inset-0 z-50 bg-cream/95" style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "500px", backgroundBlendMode: "overlay" }}>
-            <div className="min-h-screen bg-cream/80 flex flex-col">
+          <div className="fixed inset-0 z-50 bg-cream">
+            <div className="min-h-screen flex flex-col">
               <div className="flex justify-between items-center p-4 max-w-6xl mx-auto w-full">
                 <div className="flex items-center gap-2">
                   <img src={frog.url} alt="" aria-hidden className="h-14 hop" />
