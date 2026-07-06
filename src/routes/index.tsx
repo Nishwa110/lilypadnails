@@ -135,7 +135,7 @@ function Home({ go }: { go: (s: Section) => void }) {
         </div>
       </section>
 
-      <section className="grid md:grid-cols-3 gap-6">
+      <section className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
         {[
           { icon: <Heart className="w-8 h-8" />, title: "Handmade", body: "Every set painted by hand with tiny brushes and big love." },
           { icon: <Sparkles className="w-8 h-8" />, title: "Custom Designs", body: "Dream it up — we'll paint it. Perfect for weddings, birthdays, and everyday cute." },
