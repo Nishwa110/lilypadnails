@@ -122,7 +122,7 @@ function Home({ go }: { go: (s: Section) => void }) {
         <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute -top-4 -left-4 w-32 hop" />
         <img src={frog.url} alt="" aria-hidden className="hidden md:block absolute top-10 -right-4 w-24 float-slow -scale-x-100" />
         <div className="inline-block float-slow">
-          <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-80 md:w-[28rem] drop-shadow-md" />
+          <img src={logo.url} alt="Lilypad Nails" className="mx-auto w-64 sm:w-80 md:w-[28rem] max-w-full drop-shadow-md" />
         </div>
         <img src={frog.url} alt="" aria-hidden className="md:hidden mx-auto w-32 -mt-2 hop" />
         <h2 className="mt-6 font-hand text-3xl md:text-4xl text-pink-deep">tiny art. big feels. 🌸</h2>
