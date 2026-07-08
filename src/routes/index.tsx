@@ -130,7 +130,7 @@ function Home({ go }: { go: (s: Section) => void }) {
           Handmade press-on nail sets, supplies, and custom designs — made one lilypad at a time in Pakistan.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="doodle-border bg-pink-deep text-white px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition inline-block">💅 Order on WhatsApp</a>
+          <a href="https://api.whatsapp.com/send?phone=923301561394" target="_blank" rel="noreferrer" className="doodle-border bg-pink-deep text-white px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition inline-block">💅 Order on WhatsApp</a>
           <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="doodle-border bg-white text-pink-deep px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition inline-block">✨ Instagram DM</a>
         </div>
       </section>
@@ -188,7 +188,7 @@ function Supplies() {
             <h3 className="font-display text-2xl text-pink-deep">{it.name}</h3>
             <p className="font-hand text-lg text-foreground/70 mt-1">{it.note}</p>
             <p className="mt-4 font-hand text-xl text-sage-foreground">
-              <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="underline text-pink-deep">DM to order 💌</a>
+              <a href="https://api.whatsapp.com/send?phone=923301561394" target="_blank" rel="noreferrer" className="underline text-pink-deep">DM to order 💌</a>
             </p>
           </div>
         ))}
@@ -205,14 +205,14 @@ function Custom() {
         <div className="doodle-card p-8">
           <h3 className="font-display text-3xl text-pink-deep">How it works</h3>
           <ol className="mt-4 space-y-3 font-body text-foreground/80">
-            <li><span className="font-hand text-2xl text-pink-deep mr-2">1.</span>DM us your inspo, colors & vibe on <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="underline text-pink-deep">Instagram</a> or <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="underline text-pink-deep">WhatsApp</a>.</li>
+            <li><span className="font-hand text-2xl text-pink-deep mr-2">1.</span>DM us your inspo, colors & vibe on <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="underline text-pink-deep">Instagram</a> or <a href="https://api.whatsapp.com/send?phone=923301561394" target="_blank" rel="noreferrer" className="underline text-pink-deep">WhatsApp</a>.</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">2.</span>We'll send a quote and sizing kit info.</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">3.</span>Confirm & pay 50% advance to start your set.</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">4.</span>2–3 weeks processing (or add rush 🚀).</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">5.</span>Shipped straight to your door 📦</li>
           </ol>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="doodle-border bg-pink-deep text-white px-4 py-2 font-hand text-lg inline-block">💬 WhatsApp</a>
+            <a href="https://api.whatsapp.com/send?phone=923301561394" target="_blank" rel="noreferrer" className="doodle-border bg-pink-deep text-white px-4 py-2 font-hand text-lg inline-block">💬 WhatsApp</a>
             <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="doodle-border bg-white text-pink-deep px-4 py-2 font-hand text-lg inline-block">📸 Instagram</a>
           </div>
         </div>
@@ -260,7 +260,7 @@ function Shipping() {
 function Contact() {
   const items = [
     { icon: <Instagram className="w-6 h-6" />, label: "Instagram", value: "@lilypadnails.pk", href: "https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" },
-    { icon: <MessageCircle className="w-6 h-6" />, label: "WhatsApp", value: "+92 330 1561394", href: "https://wa.me/923301561394" },
+    { icon: <MessageCircle className="w-6 h-6" />, label: "WhatsApp", value: "+92 330 1561394", href: "https://api.whatsapp.com/send?phone=923301561394" },
     { icon: <Mail className="w-6 h-6" />, label: "Email", value: "lilypadnails.pk@gmail.com", href: "mailto:lilypadnails.pk@gmail.com" },
   ];
   return (
