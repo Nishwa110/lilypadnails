@@ -130,8 +130,8 @@ function Home({ go }: { go: (s: Section) => void }) {
           Handmade press-on nail sets, supplies, and custom designs — made one lilypad at a time in Pakistan.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <button onClick={() => go("sets")} className="doodle-border bg-pink-deep text-white px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition">💅 Shop Nail Sets</button>
-          <button onClick={() => go("custom")} className="doodle-border bg-white text-pink-deep px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition">✨ Custom Order</button>
+          <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="doodle-border bg-pink-deep text-white px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition inline-block">💅 Order on WhatsApp</a>
+          <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="doodle-border bg-white text-pink-deep px-5 sm:px-6 py-3 font-hand text-lg sm:text-xl hover:scale-105 transition inline-block">✨ Instagram DM</a>
         </div>
       </section>
 
