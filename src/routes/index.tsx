@@ -29,7 +29,7 @@ function Index() {
   return (
     <div
       className="min-h-screen relative overflow-x-hidden"
-      style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.68), rgba(253,247,240,0.68)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px", backgroundBlendMode: "normal, normal" }}
+      style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.52), rgba(253,247,240,0.52)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px", backgroundBlendMode: "normal, normal" }}
     >
       <div className="min-h-screen">
         {/* Header */}
@@ -52,7 +52,7 @@ function Index() {
 
         {/* Doodle Menu Overlay */}
         {open && (
-          <div className="fixed inset-0 z-50 overflow-y-auto" style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.72), rgba(253,247,240,0.72)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px" }}>
+          <div className="fixed inset-0 z-50 overflow-y-auto" style={{ backgroundImage: `linear-gradient(rgba(253,247,240,0.6), rgba(253,247,240,0.6)), url(${checkeredBg.url})`, backgroundSize: "auto, 420px" }}>
             <div className="min-h-screen flex flex-col">
               <div className="flex justify-between items-center p-3 sm:p-4 max-w-6xl mx-auto w-full gap-3">
                 <div className="flex min-w-0 items-center gap-2">
