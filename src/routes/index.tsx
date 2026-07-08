@@ -187,7 +187,9 @@ function Supplies() {
           <div key={it.name} className="doodle-card p-6" style={{ transform: `rotate(${(i % 3) - 1}deg)` }}>
             <h3 className="font-display text-2xl text-pink-deep">{it.name}</h3>
             <p className="font-hand text-lg text-foreground/70 mt-1">{it.note}</p>
-            <p className="mt-4 font-hand text-xl text-sage-foreground">DM to order 💌</p>
+            <p className="mt-4 font-hand text-xl text-sage-foreground">
+              <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="underline text-pink-deep">DM to order 💌</a>
+            </p>
           </div>
         ))}
       </div>
@@ -203,12 +205,16 @@ function Custom() {
         <div className="doodle-card p-8">
           <h3 className="font-display text-3xl text-pink-deep">How it works</h3>
           <ol className="mt-4 space-y-3 font-body text-foreground/80">
-            <li><span className="font-hand text-2xl text-pink-deep mr-2">1.</span>DM us your inspo, colors & vibe on Instagram or WhatsApp.</li>
+            <li><span className="font-hand text-2xl text-pink-deep mr-2">1.</span>DM us your inspo, colors & vibe on <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="underline text-pink-deep">Instagram</a> or <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="underline text-pink-deep">WhatsApp</a>.</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">2.</span>We'll send a quote and sizing kit info.</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">3.</span>Confirm & pay 50% advance to start your set.</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">4.</span>2–3 weeks processing (or add rush 🚀).</li>
             <li><span className="font-hand text-2xl text-pink-deep mr-2">5.</span>Shipped straight to your door 📦</li>
           </ol>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a href="https://wa.me/923301561394" target="_blank" rel="noreferrer" className="doodle-border bg-pink-deep text-white px-4 py-2 font-hand text-lg inline-block">💬 WhatsApp</a>
+            <a href="https://www.instagram.com/lilypadnails.pk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="doodle-border bg-white text-pink-deep px-4 py-2 font-hand text-lg inline-block">📸 Instagram</a>
+          </div>
         </div>
         <div className="doodle-card p-8">
           <h3 className="font-display text-3xl text-pink-deep">Perfect for</h3>
